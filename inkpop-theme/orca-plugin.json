@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 2,
+  "id": "inkpop-theme",
+  "name": "Inkpop",
+  "version": "0.1.0",
+  "description": "Comic-book app themes, terminal palettes and ink-outlined file icons.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "inkpop-night",
+        "title": "Inkpop Night",
+        "path": "themes/night.json"
+      }
+    ]
+  }
+}
