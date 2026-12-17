@@ -20,6 +20,18 @@
         "title": "Inkpop Day",
         "path": "themes/day.json"
       }
+    ],
+    "terminalThemes": [
+      {
+        "id": "inkpop-night",
+        "title": "Inkpop Night",
+        "path": "terminal/night.json"
+      },
+      {
+        "id": "inkpop-day",
+        "title": "Inkpop Day",
+        "path": "terminal/day.json"
+      }
     ]
   }
 }
