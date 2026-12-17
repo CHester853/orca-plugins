@@ -32,6 +32,13 @@
         "title": "Inkpop Day",
         "path": "terminal/day.json"
       }
+    ],
+    "iconThemes": [
+      {
+        "id": "inkpop-icons",
+        "title": "Inkpop Icons",
+        "path": "icons/theme.json"
+      }
     ]
   }
 }

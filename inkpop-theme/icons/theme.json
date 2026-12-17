@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "icons": {
+    "file": "icons/file.svg",
+    "folder": "icons/folder.svg",
+    "folder-open": "icons/folder-open.svg"
+  },
+  "fileNames": {
+    "readme.md": "icons/doc.svg",
+    ".gitignore": "icons/badge.svg",
+    ".env": "icons/badge.svg",
+    "package-lock.json": "icons/badge.svg"
+  },
+  "fileExtensions": {
+    "ts": "icons/ts.svg",
+    "tsx": "icons/ts.svg",
+    "js": "icons/ts.svg",
+    "jsx": "icons/ts.svg",
+    "mjs": "icons/ts.svg",
+    "cjs": "icons/ts.svg",
+    "html": "icons/html.svg",
+    "htm": "icons/html.svg",
+    "css": "icons/css.svg",
+    "scss": "icons/css.svg",
+    "sass": "icons/css.svg",
+    "less": "icons/css.svg",
+    "json": "icons/config.svg",
+    "jsonc": "icons/config.svg",
+    "yaml": "icons/config.svg",
+    "yml": "icons/config.svg",
+    "toml": "icons/config.svg",
+    "ini": "icons/config.svg",
+    "py": "icons/python.svg",
+    "md": "icons/doc.svg",
+    "mdx": "icons/doc.svg",
+    "txt": "icons/doc.svg",
+    "png": "icons/image.svg",
+    "jpg": "icons/image.svg",
+    "jpeg": "icons/image.svg",
+    "gif": "icons/image.svg",
+    "svg": "icons/image.svg",
+    "webp": "icons/image.svg",
+    "lock": "icons/badge.svg",
+    "test.ts": "icons/test.svg",
+    "test.js": "icons/test.svg",
+    "spec.ts": "icons/test.svg",
+    "spec.js": "icons/test.svg",
+    "test.tsx": "icons/test.svg",
+    "test.jsx": "icons/test.svg"
+  }
+}
