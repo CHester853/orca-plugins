@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check text contrast in Orca app theme JSON files.
 
-Usage: python3 tools/contrast.py THEME.json [THEME.json ...]
+Usage: python3 tools/contrast.py THEME.json [THEME.json ...]  (app or terminal theme files)
 Exits non-zero if any pair is below its minimum ratio (WCAG relative luminance).
 """
 import json
@@ -35,8 +35,29 @@ def ratio(a, b):
     return (la + 0.05) / (lb + 0.05)
 
 
+MIN_TERMINAL = 3.0  # ANSI colors; black is exempt (conventionally matches the background)
+
+
+def check_terminal(path, theme):
+    term = theme["terminal"]
+    bg = term["background"]
+    failures = []
+    print(path)
+    for key, color in term.items():
+        if key in ("background", "black"):
+            continue
+        r = ratio(color, bg)
+        ok = r >= MIN_TERMINAL
+        print(f"  {'ok ' if ok else 'BAD'} {r:5.2f} (min {MIN_TERMINAL}) terminal {key}: {color} on {bg}")
+        if not ok:
+            failures.append(f"terminal {key}")
+    return failures
+
+
 def check(path):
     theme = json.load(open(path))
+    if "terminal" in theme:
+        return check_terminal(path, theme)
     tokens = theme["tokens"]
     bg = tokens["--background"]
     failures = []

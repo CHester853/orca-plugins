@@ -22,4 +22,5 @@ Then pick the themes in Orca under **Settings → Appearance**: the app theme, t
 
 - Orca themes accept plain colors only, so the halftone dots appear on the folder icons, not behind the editor.
 - Code colors are checked for at least 4.5:1 contrast against the editor background (comments at least 3:1). Run `python3 tools/contrast.py inkpop-theme/themes/*.json` from the repository root.
-- Test files (`*.test.ts`, `*.spec.js` and similar) are mapped to the impact burst icon.
+- Test files ending in `.test.ts`, `.test.tsx`, `.test.js`, `.test.jsx`, `.spec.ts` or `.spec.js` are mapped to the impact burst icon. Whether Orca matches these two-part endings is not yet confirmed; if it does not, those files show the speech bubble for their language.
+- Orca refuses `--destructive` theme keys, so destructive buttons keep Orca's default red.
