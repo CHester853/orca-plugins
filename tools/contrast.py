@@ -17,6 +17,13 @@ PAIRS = [
     ("--muted-foreground", "--muted"),
     ("--primary-foreground", "--primary"),
     ("--accent-foreground", "--accent"),
+    ("--sidebar-foreground", "--sidebar"),
+    ("--sidebar-accent-foreground", "--sidebar-accent"),
+    ("--tab-active-foreground", "--tab-active"),
+    ("--tab-inactive-foreground", "--tab-inactive"),
+    ("--host-badge-foreground", "--host-badge"),
+    ("--chat-inline-code-foreground", "--chat-inline-code"),
+    ("--text-link", "--background"),
 ]
 
 
