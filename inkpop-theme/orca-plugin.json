@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "inkpop-theme",
   "name": "Inkpop",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Comic-book app themes, terminal palettes and ink-outlined file icons.",
   "engines": {
     "orca": ">=1.4.246"
